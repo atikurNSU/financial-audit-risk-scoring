@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+faker
+tabulate
+# for the next phases: shap, streamlit, matplotlib, seaborn, mlflow

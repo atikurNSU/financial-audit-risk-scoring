@@ -1,0 +1,9 @@
+outputs/audit_logs.csv
+outputs/users.csv
+data/
+*.db
+mlruns/
+__pycache__/
+.venv/
+*.pyc
+demo_video/

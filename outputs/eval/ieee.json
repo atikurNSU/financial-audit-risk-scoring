@@ -1,0 +1,309 @@
+{
+  "info": {
+    "dataset": "ieee",
+    "unit": "transaction",
+    "proposal_features": [
+      "login_hour",
+      "transaction_amount_zscore",
+      "transaction_frequency",
+      "days_since_last_login",
+      "weekend_flag",
+      "ip_country_mismatch"
+    ],
+    "description": "IEEE-CIS train_transaction + train_identity; 6 proposal features + 10 raw Vesta columns",
+    "n_rows": 590540,
+    "n_train": 472432,
+    "n_test": 118108,
+    "n_tuning_rows": 150000,
+    "train_positive_rate": 0.03513521522674162,
+    "test_positive_rate": 0.034409184813899145,
+    "test_positives": 4064,
+    "features": [
+      "login_hour",
+      "transaction_amount_zscore",
+      "transaction_frequency",
+      "days_since_last_login",
+      "weekend_flag",
+      "ip_country_mismatch",
+      "TransactionAmt",
+      "ProductCD_code",
+      "has_device_info",
+      "n_email_domains_card",
+      "dist1",
+      "D1",
+      "D3",
+      "D10",
+      "C1",
+      "C13"
+    ],
+    "seconds": 706
+  },
+  "models": {
+    "Logistic Regression": {
+      "cv_metric": "F1",
+      "cv_mean": 0.12832681695039766,
+      "cv_std": 0.001923699868448169,
+      "best_params": {
+        "C": 0.01
+      },
+      "tuned": {
+        "threshold": 0.7198643419037464,
+        "Accuracy": 0.9105141057337353,
+        "Precision": 0.14503983411546437,
+        "Recall": 0.32701771653543305,
+        "F1": 0.20095259696076206,
+        "ROC_AUC": 0.7541570241434651,
+        "PR_AUC": 0.10388123641755923,
+        "TN": 106210,
+        "FP": 7834,
+        "FN": 2735,
+        "TP": 1329
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "Accuracy": 0.7750956751447827,
+        "Precision": 0.08636982020075744,
+        "Recall": 0.578001968503937,
+        "F1": 0.15028310034867726,
+        "ROC_AUC": 0.7541570241434651,
+        "PR_AUC": 0.10388123641755923,
+        "TN": 89196,
+        "FP": 24848,
+        "FN": 1715,
+        "TP": 2349
+      }
+    },
+    "Decision Tree": {
+      "cv_metric": "F1",
+      "cv_mean": 0.22852071457872833,
+      "cv_std": 0.001345067349587709,
+      "best_params": {
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      "tuned": {
+        "threshold": 0.8693902314489531,
+        "Accuracy": 0.9645493954685542,
+        "Precision": 0.4766957180750284,
+        "Recall": 0.3095472440944882,
+        "F1": 0.37535431896165894,
+        "ROC_AUC": 0.7774647932542682,
+        "PR_AUC": 0.2523266940998748,
+        "TN": 112663,
+        "FP": 1381,
+        "FN": 2806,
+        "TP": 1258
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "Accuracy": 0.6751532495681918,
+        "Precision": 0.07250567034719972,
+        "Recall": 0.7157972440944882,
+        "F1": 0.1316736449021161,
+        "ROC_AUC": 0.7774647932542682,
+        "PR_AUC": 0.2523266940998748,
+        "TN": 76832,
+        "FP": 37212,
+        "FN": 1155,
+        "TP": 2909
+      }
+    },
+    "Random Forest": {
+      "cv_metric": "F1",
+      "cv_mean": 0.4739081590782602,
+      "cv_std": 0.019046540349102848,
+      "best_params": {
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 100
+      },
+      "tuned": {
+        "threshold": 0.5630152114976378,
+        "Accuracy": 0.9525603684763099,
+        "Precision": 0.34413611504962527,
+        "Recall": 0.4180610236220472,
+        "F1": 0.37751360959893343,
+        "ROC_AUC": 0.8509932608722368,
+        "PR_AUC": 0.3849175473013129,
+        "TN": 110806,
+        "FP": 3238,
+        "FN": 2365,
+        "TP": 1699
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "Accuracy": 0.9390388458021471,
+        "Precision": 0.2747773628267739,
+        "Recall": 0.47071850393700787,
+        "F1": 0.3469980047161255,
+        "ROC_AUC": 0.8509932608722368,
+        "PR_AUC": 0.3849175473013129,
+        "TN": 108995,
+        "FP": 5049,
+        "FN": 2151,
+        "TP": 1913
+      }
+    },
+    "Gradient Boosting": {
+      "cv_metric": "F1",
+      "cv_mean": 0.28215658484111295,
+      "cv_std": 0.00801504580711353,
+      "best_params": {
+        "learning_rate": 0.1,
+        "max_depth": 8,
+        "max_iter": 200
+      },
+      "tuned": {
+        "threshold": 0.8287561299101535,
+        "Accuracy": 0.9643969925830596,
+        "Precision": 0.4797588285960379,
+        "Recall": 0.4111712598425197,
+        "F1": 0.44282496356168016,
+        "ROC_AUC": 0.8715799242045549,
+        "PR_AUC": 0.4251452126372333,
+        "TN": 112232,
+        "FP": 1812,
+        "FN": 2393,
+        "TP": 1671
+      },
+      "at_0.5": {
+        "threshold": 0.5,
+        "Accuracy": 0.8599163477495174,
+        "Precision": 0.15592435353145503,
+        "Recall": 0.6958661417322834,
+        "F1": 0.2547632989504977,
+        "ROC_AUC": 0.8715799242045549,
+        "PR_AUC": 0.4251452126372333,
+        "TN": 98735,
+        "FP": 15309,
+        "FN": 1236,
+        "TP": 2828
+      }
+    },
+    "Isolation Forest": {
+      "cv_metric": "ROC-AUC",
+      "cv_mean": 0.5920280431887106,
+      "cv_std": 0.004351750445075623,
+      "best_params": {
+        "max_samples": 256,
+        "n_estimators": 200
+      },
+      "tuned": {
+        "threshold": 96.48647847732583,
+        "Accuracy": 0.919895350018627,
+        "Precision": 0.02314896624845379,
+        "Recall": 0.032234251968503935,
+        "F1": 0.026946415715314205,
+        "ROC_AUC": 0.5672029081726848,
+        "PR_AUC": 0.039068880779165996,
+        "TN": 108516,
+        "FP": 5528,
+        "FN": 3933,
+        "TP": 131
+      },
+      "at_0.5": {
+        "threshold": 96.48647847732583,
+        "Accuracy": 0.919895350018627,
+        "Precision": 0.02314896624845379,
+        "Recall": 0.032234251968503935,
+        "F1": 0.026946415715314205,
+        "ROC_AUC": 0.5672029081726848,
+        "PR_AUC": 0.039068880779165996,
+        "TN": 108516,
+        "FP": 5528,
+        "FN": 3933,
+        "TP": 131
+      }
+    }
+  },
+  "hybrid": {
+    "alpha": 0.7,
+    "threshold": 61.0,
+    "Accuracy": 0.965125139702645,
+    "Precision": 0.4913766070868611,
+    "Recall": 0.3855807086614173,
+    "F1": 0.43209706328415826,
+    "ROC_AUC": 0.826625561463085,
+    "PR_AUC": 0.40387410017048986,
+    "TN": 112422,
+    "FP": 1622,
+    "FN": 2497,
+    "TP": 1567
+  },
+  "bands": {
+    "Low": {
+      "n": 76294,
+      "positives": 793
+    },
+    "Medium": {
+      "n": 38625,
+      "positives": 1704
+    },
+    "High": {
+      "n": 2398,
+      "positives": 904
+    },
+    "Critical": {
+      "n": 791,
+      "positives": 663
+    }
+  },
+  "majority_voting": {
+    "n_models": 5,
+    "majority_threshold": 3,
+    "Accuracy": 0.9687235411657127,
+    "Precision": 0.5866916588566073,
+    "Recall": 0.3080708661417323,
+    "F1": 0.404001290738948,
+    "TN": 113162,
+    "FP": 882,
+    "FN": 2812,
+    "TP": 1252,
+    "vote_detail": {
+      "Logistic Regression": {
+        "threshold": 0.7198643419037464,
+        "votes_fraud": 9163
+      },
+      "Decision Tree": {
+        "threshold": 0.8693902314489531,
+        "votes_fraud": 2639
+      },
+      "Random Forest": {
+        "threshold": 0.5630152114976378,
+        "votes_fraud": 4937
+      },
+      "Gradient Boosting": {
+        "threshold": 0.8287561299101535,
+        "votes_fraud": 3483
+      },
+      "Isolation Forest": {
+        "threshold": 96.48647847732583,
+        "votes_fraud": 5659
+      }
+    },
+    "agreement_with_hybrid": 0.9884089138754361
+  },
+  "ablation_proposal_features_only": {
+    "features": [
+      "login_hour",
+      "transaction_amount_zscore",
+      "transaction_frequency",
+      "days_since_last_login",
+      "weekend_flag",
+      "ip_country_mismatch"
+    ],
+    "random_forest": {
+      "threshold": 0.5,
+      "Accuracy": 0.9063738273444644,
+      "Precision": 0.0706041257367387,
+      "Recall": 0.14148622047244094,
+      "F1": 0.0942005242463958,
+      "ROC_AUC": 0.6216700272663791,
+      "PR_AUC": 0.05740958250175371,
+      "TN": 106475,
+      "FP": 7569,
+      "FN": 3489,
+      "TP": 575
+    }
+  }
+}
