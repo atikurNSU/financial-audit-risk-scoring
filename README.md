@@ -48,10 +48,8 @@ The Kaggle files are not included (licence and size). Download them from
 | `plots.py` | ROC and PR curves, confusion matrices, band charts, SHAP charts into `figures/` |
 | `explain.py` | SHAP explanations and plain-English labels |
 | `app.py` | Streamlit dashboard (audit-log mode and Credit Card mode, detected from the CSV columns) |
-| `make_demo_video.py` | Records the captioned dashboard walkthrough with Playwright |
 | `validate.py` | Early quick comparison and the difficulty sweep (kept for the record) |
 | `demo/` | Unseen synthetic log (different seed and users) and a 3,000-row Credit Card sample |
-| `demo_video/dashboard_demo.mp4` | About 80-second walkthrough of the dashboard |
 | [`paper/`](paper/Risk_Scoring_Paper_FINAL_IEEE.pdf) | The accompanying research paper (PDF) |
 | `figures/` | All paper figures |
 | `outputs/eval/` | Raw evaluation results (JSON), confidence intervals and saved test predictions |
@@ -143,4 +141,4 @@ git push -u origin main
 ```
 
 `.gitignore` already excludes the raw Kaggle data, `mlruns/`, `mlflow.db` and the large derived CSVs.
-`models/*.joblib` (16 MB and about 4 MB) are small enough to commit. Licence: MIT (`LICENSE`; replace "The authors" with your name).
+`models/*.joblib` (16 MB and about 4 MB) are small enough to commit. Licence: MIT (see `LICENSE`).

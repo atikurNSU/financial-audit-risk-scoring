@@ -1,6 +1,10 @@
 pandas
 numpy
-scikit-learn
+scikit-learn==1.9.1  # the saved models in models/ were trained with this version and do not load in 1.10
+joblib
 faker
 tabulate
-# for the next phases: shap, streamlit, matplotlib, seaborn, mlflow
+shap
+matplotlib
+streamlit
+mlflow
