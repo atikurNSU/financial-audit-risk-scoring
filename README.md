@@ -130,15 +130,6 @@ Labels in the demo files (`scenario`, `is_malicious`, `Class`) are never used as
 | weekend_flag | session starts Saturday or Sunday |
 | ip_country_mismatch | any event from a country other than the registered one |
 
-## Put it on GitHub
+## Licence
 
-```bash
-cd risk_framework
-git init && git add . && git commit -m "Security risk scoring framework"
-git branch -M main
-git remote add origin https://github.com/<your-user>/<your-repo>.git
-git push -u origin main
-```
-
-`.gitignore` already excludes the raw Kaggle data, `mlruns/`, `mlflow.db` and the large derived CSVs.
-`models/*.joblib` (16 MB and about 4 MB) are small enough to commit. Licence: MIT (see `LICENSE`).
+MIT, see [`LICENSE`](LICENSE).
