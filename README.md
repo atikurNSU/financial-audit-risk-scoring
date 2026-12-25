@@ -4,6 +4,8 @@ A lightweight, explainable risk-scoring engine. It turns behavioural features of
 **0 to 100 risk score**, assigns a **risk band** (Low, Medium, High, Critical), and explains each score with **SHAP**
 in plain English. A Streamlit dashboard lets an analyst upload a CSV and review the ranked, explained results.
 
+**Live demo:** https://audit-risk-scoring.streamlit.app/ (press a demo button on the left; if the app is asleep, wake it and wait a moment)
+
 ```
 RiskScore = α · 100 · P(Random Forest)  +  (1 − α) · A(Isolation Forest)        α = 0.7
             supervised                      unsupervised anomaly percentile (0-100)
